@@ -1,11 +1,10 @@
-   ``` 
-<!--
+
         Met qeuryselector kun je classes uit je css halen. 
         Dit gebruik je dus als je bepaalde voor bepaalde classes een interactie wilt maken 
         Dit is hoe je de code opschrijft: const footer = document.qeurySelector(".footer"); 
-        Dus eerst Const, vervolgens hoe je het in je JS wilt noemen, daarna de qeuryselector, en in de "" schrijf je de .class op van je CSS
-    
-    -->
+        Dus eerst Const, vervolgens hoe je het in je JS wilt noemen, daarna de qeuryselector, en in de "" schrijf je de .class op van je 
+  
+   ``` 
     <script>
       const hamburger = document.querySelector(".hamburger");
       const navMenu = document.querySelector(".nav-menu");
