@@ -1,12 +1,5 @@
 
 
-# uitleg JS 
-
-        Met qeuryselector kun je classes uit je css halen. 
-        Dit gebruik je dus als je bepaalde voor bepaalde classes een interactie wilt maken 
-        Dit is hoe je de code opschrijft: const footer = document.qeurySelector(".footer"); 
-        Dus eerst Const, vervolgens hoe je het in je JS wilt noemen, daarna de qeuryselector, en in de "" schrijf je de .class op van je 
-
    ``` JS
     <script>
       const hamburger = document.querySelector(".hamburger");
@@ -26,7 +19,7 @@
       Andere voorbeelden van Mouse events zijn: contextmenu(rechtermuisknop), mouseover/mouseout(als je met je muis erover heen gaat/eraf)
       en mouse move, zo heb je nog veel meer. 
     
-     Wat ik heb gedaan is, als je hamburger.classList.toggle("active") komt er een stukje CSS, zodra je dus op de hamburger menu klikt komt er
+     Wat ik heb gedaan is, als je hamburger.classList.toggle("active") komt er een stukje CSS, zodra je dus op de hamburger menu klikt        komt er
      een CSS animatie dat de hamburger menu verandert naar een kruis.
 
      bij navMenu.classList.toggle("active"), komt er ook een stukje CSS met animatie te voorschijn, hierbij zie je de navMenu, in een dropdown achtige idee
